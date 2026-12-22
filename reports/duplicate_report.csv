@@ -1,0 +1,12 @@
+table_name,check_type,subset_column,total_rows,non_null_rows,unique_values,duplicate_rows,notes
+dt_master,exact_full_row,ALL_COLUMNS,1151,1151,1151,0,Exact duplicates across all columns
+dt_master,key_column,dt_id,1151,1151,1151,0,
+dt_master,key_column,dt_loading_key,1151,1151,1147,4,4 colliding dt_loading_key pairs confirmed (source masking collision)
+dt_peak_loading_2026_05,exact_full_row,ALL_COLUMNS,12385,12385,12385,0,Exact duplicates across all columns
+dt_peak_loading_2026_05,key_column,dt_loading_key,12385,12385,6982,5403,Expected: multiple daily observations per DT across May 2026
+train_maintenance_notifications,exact_full_row,ALL_COLUMNS,283,283,283,0,Exact duplicates across all columns
+train_maintenance_notifications,key_column,dt_maint_id,283,241,207,34,Expected: multiple notifications per DT; nulls excluded
+val_maintenance_notifications,exact_full_row,ALL_COLUMNS,186,186,186,0,Exact duplicates across all columns
+val_maintenance_notifications,key_column,dt_maint_id,186,170,161,9,Expected: multiple notifications per DT; nulls excluded
+test_prediction_candidates,exact_full_row,ALL_COLUMNS,329,329,329,0,Exact duplicates across all columns
+test_prediction_candidates,key_column,dt_maint_id,329,329,329,0,Primary candidate key; must be 0 duplicates

@@ -1,0 +1,58 @@
+{
+  "project": "GRIDWATCH \u2014 Predictive Maintenance of Distribution Transformers",
+  "trained_at_utc": "2026-12-22T07:34:34.420267+00:00",
+  "entity_key": "dt_maint_id",
+  "data_integrity_note": "Strictly uses maintenance_notifications ecosystem only. No join to dt_master or dt_peak_loading_2026_05 (different salted-hash scheme).",
+  "optional_libraries_status": {
+    "xgboost": "not_installed",
+    "lightgbm": "not_installed",
+    "catboost": "not_installed",
+    "shap": "not_installed"
+  },
+  "train_cutoff_date": "2026-04-01",
+  "val_window": {
+    "start": "2026-04-01",
+    "end": "2026-05-31"
+  },
+  "n_train_dts": 207,
+  "n_val_positives": 14,
+  "positive_rate": 0.0676,
+  "n_features": 65,
+  "cv_scheme": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+  "selection_metric": "average_precision",
+  "best_model_name": "LogisticRegression",
+  "best_model_metrics": {
+    "cv_ap_mean": 0.6236,
+    "cv_ap_std": 0.3376,
+    "oof_average_precision": 0.4114,
+    "oof_pr_auc": 0.3743,
+    "oof_roc_auc": 0.819,
+    "precision_at_20": 0.35,
+    "recall_at_50": 0.6429,
+    "best_f1": 0.5455,
+    "best_threshold": 0.8731
+  },
+  "best_params": {
+    "clf__C": 0.05,
+    "clf__class_weight": "balanced"
+  },
+  "score_type": "uncalibrated_risk_score",
+  "score_calibration_status": {
+    "calibrated": false,
+    "note": "Outputs are uncalibrated ranking scores from class_weight='balanced' LogisticRegression, NOT calibrated failure probabilities. With only 14 positives, nested sigmoid calibration degraded OOF AP from 0.4114 to 0.3352.",
+    "audit_report": "reports/calibration_audit.json",
+    "oof_brier_score": 0.1147,
+    "constant_base_rate_brier": 0.0631,
+    "oof_log_loss": 0.3869,
+    "constant_base_rate_log_loss": 0.2475,
+    "oof_mean_pred": 0.2603,
+    "base_rate": 0.0676
+  },
+  "risk_tier_policy": {
+    "policy_type": "rank_based",
+    "critical": "1-20",
+    "high": "21-50",
+    "medium": "51-120",
+    "low": "121-329"
+  }
+}

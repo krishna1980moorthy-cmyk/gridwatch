@@ -1,0 +1,767 @@
+{
+  "model_name": "LogisticRegression",
+  "shap_installed": false,
+  "method_note": "Permutation importance (AP) + LogisticRegression standardized coefficients (SHAP not installed).",
+  "top_20_explanations": [
+    {
+      "rank": 1,
+      "dt_maint_id": "4347b37b74bf",
+      "risk_score": 0.977551,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 165.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 2.008
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "dt_maint_id": "c9a2da3b064b",
+      "risk_score": 0.975829,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 130.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.5672
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 2.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.7612
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 2.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.7612
+        },
+        {
+          "feature": "part_transformer",
+          "value": 4.0,
+          "cohort_mean": 0.4831,
+          "contribution_proxy": -0.5883
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "dt_maint_id": "5a4ab574ff07",
+      "risk_score": 0.959227,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 179.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 2.1842
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "failures_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        },
+        {
+          "feature": "notifs_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "dt_maint_id": "e4015ef8c875",
+      "risk_score": 0.958878,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 129.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.5546
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 0.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": -0.2158
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "dt_maint_id": "c3eb5a816109",
+      "risk_score": 0.958503,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "active_span_days",
+          "value": 70.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 0.8117
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "dt_maint_id": "3a968425c361",
+      "risk_score": 0.941851,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 188.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 2.2976
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 2.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.7612
+        },
+        {
+          "feature": "failures_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        },
+        {
+          "feature": "notifs_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "dt_maint_id": "40886db19bec",
+      "risk_score": 0.924296,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 124.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.4917
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        },
+        {
+          "feature": "preventive_last_90d",
+          "value": 1.0,
+          "cohort_mean": 0.2657,
+          "contribution_proxy": -0.2678
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 124.0,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.2212
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "dt_maint_id": "9a6d38b9e229",
+      "risk_score": 0.921246,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 155.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.882
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "days_since_last_notif",
+          "value": 31.0,
+          "cohort_mean": 97.3961,
+          "contribution_proxy": 0.3093
+        },
+        {
+          "feature": "preventive_last_90d",
+          "value": 1.0,
+          "cohort_mean": 0.2657,
+          "contribution_proxy": -0.2678
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "dt_maint_id": "1043622cb9c6",
+      "risk_score": 0.914569,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 141.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.7057
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 2.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.7612
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 2.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.7612
+        },
+        {
+          "feature": "failures_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "dt_maint_id": "20c5198294f3",
+      "risk_score": 0.9134,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 133.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.605
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        },
+        {
+          "feature": "min_gap_days",
+          "value": 28.0,
+          "cohort_mean": 289.2077,
+          "contribution_proxy": 0.3273
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 66.5,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.2978
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "dt_maint_id": "2fb4d07751f1",
+      "risk_score": 0.906413,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 120.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.4413
+        },
+        {
+          "feature": "kw_dtpm",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "n_preventive",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 0.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": -0.352
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "dt_maint_id": "924184b47a6f",
+      "risk_score": 0.894213,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "active_span_days",
+          "value": 60.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 0.6858
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 60.0,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.3065
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "dt_maint_id": "fbe2a5b5ed3c",
+      "risk_score": 0.886766,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "active_span_days",
+          "value": 72.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 0.8369
+        },
+        {
+          "feature": "notifs_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "failures_last_60d",
+          "value": 1.0,
+          "cohort_mean": 0.2174,
+          "contribution_proxy": 0.3342
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 72.0,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.2905
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "dt_maint_id": "bbd895ac7433",
+      "risk_score": 0.855732,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 151.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.8317
+        },
+        {
+          "feature": "zone_BCDD1_UN6",
+          "value": 1.0,
+          "cohort_mean": 0.0676,
+          "contribution_proxy": -0.6848
+        },
+        {
+          "feature": "kw_dtpm",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "n_preventive",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "dt_maint_id": "e1f539734787",
+      "risk_score": 0.839626,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 131.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.5798
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "preventive_last_90d",
+          "value": 1.0,
+          "cohort_mean": 0.2657,
+          "contribution_proxy": -0.2678
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 0.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": -0.2158
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 131.0,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.2119
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "dt_maint_id": "614472d3de9a",
+      "risk_score": 0.822634,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 120.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.4413
+        },
+        {
+          "feature": "zone_BCDD1_UN6",
+          "value": 1.0,
+          "cohort_mean": 0.0676,
+          "contribution_proxy": -0.6848
+        },
+        {
+          "feature": "kw_dtpm",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "n_preventive",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "dt_maint_id": "8b38385de821",
+      "risk_score": 0.799916,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 120.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 1.4413
+        },
+        {
+          "feature": "zone_BCDD1_UN6",
+          "value": 1.0,
+          "cohort_mean": 0.0676,
+          "contribution_proxy": -0.6848
+        },
+        {
+          "feature": "kw_dtpm",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "n_preventive",
+          "value": 2.0,
+          "cohort_mean": 0.5314,
+          "contribution_proxy": 0.4702
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 1.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": 0.3961
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "dt_maint_id": "fcf6ab9a0b44",
+      "risk_score": 0.788697,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "active_span_days",
+          "value": 83.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 0.9754
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 83.0,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.2758
+        },
+        {
+          "feature": "preventive_last_90d",
+          "value": 1.0,
+          "cohort_mean": 0.2657,
+          "contribution_proxy": -0.2678
+        },
+        {
+          "feature": "min_gap_days",
+          "value": 83.0,
+          "cohort_mean": 289.2077,
+          "contribution_proxy": 0.2584
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "dt_maint_id": "a30c32ceacd6",
+      "risk_score": 0.769988,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "active_span_days",
+          "value": 42.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 0.4591
+        },
+        {
+          "feature": "mean_gap_days",
+          "value": 42.0,
+          "cohort_mean": 289.9803,
+          "contribution_proxy": 0.3305
+        },
+        {
+          "feature": "min_gap_days",
+          "value": 42.0,
+          "cohort_mean": 289.2077,
+          "contribution_proxy": 0.3098
+        },
+        {
+          "feature": "is_high_kva_ge_500",
+          "value": 0.0,
+          "cohort_mean": 0.3527,
+          "contribution_proxy": -0.2158
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "dt_maint_id": "840763f26588",
+      "risk_score": 0.753842,
+      "risk_tier": "CRITICAL",
+      "top_drivers": [
+        {
+          "feature": "active_span_days",
+          "value": 180.0,
+          "cohort_mean": 5.5362,
+          "contribution_proxy": 2.1968
+        },
+        {
+          "feature": "zone_BCDD1_DLT",
+          "value": 1.0,
+          "cohort_mean": 0.1981,
+          "contribution_proxy": 1.4251
+        },
+        {
+          "feature": "failures_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        },
+        {
+          "feature": "notifs_last_30d",
+          "value": 1.0,
+          "cohort_mean": 0.0338,
+          "contribution_proxy": -0.6712
+        },
+        {
+          "feature": "part_transformer",
+          "value": 4.0,
+          "cohort_mean": 0.4831,
+          "contribution_proxy": -0.5883
+        }
+      ]
+    }
+  ]
+}

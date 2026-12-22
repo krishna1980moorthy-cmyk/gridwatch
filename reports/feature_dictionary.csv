@@ -1,0 +1,27 @@
+table_name,column_name,dtype,description,integrity_note
+dt_master,dt_id,string,Salted hash DT code (master ecosystem),Not joinable to dt_maint_id
+dt_master,dt_loading_key,string,Salted hash join key to dt_peak_loading_2026_05,4 colliding pairs
+dt_master,dt_name,string,Transformer name/location label,Embedded raw codes replaced with [DT]
+dt_master,feeder_name,string,11 kV feeder name,Unmasked asset name
+dt_master,rating_kva,int64,Transformer capacity rating (kVA),Static
+dt_peak_loading_2026_05,month_year,datetime64,Report month (2026-05-01),Single month only
+dt_peak_loading_2026_05,analysis_date,datetime64,Date of slot-wise peak,May 2026 (val period)
+dt_peak_loading_2026_05,dt_loading_key,string,Salted hash join key to dt_master,4 colliding pairs
+dt_peak_loading_2026_05,dt_name,string,Transformer name/location label,Embedded raw codes replaced with [DT]
+dt_peak_loading_2026_05,dt_capacity_kva,int64,Transformer capacity (kVA),Static
+dt_peak_loading_2026_05,peak_kva_avg_8_slots,float64,Peak kVA averaged over 8 consistent 15-min slots,Loading metric
+dt_peak_loading_2026_05,loading_fraction,float64,peak_kva / capacity (0-1),Loading ratio
+dt_peak_loading_2026_05,time_slot,string,Start HH:MM:SS of peak slot,Time of day
+dt_peak_loading_2026_05,persistent_loading_band,string,Under / Optimally / Over loaded,Categorical band
+maintenance_notifications,dt_maint_id,string,Salted hash DT code (maintenance ecosystem),DIFFERENT hash scheme; NO join to dt_master
+maintenance_notifications,notification_type,string,Breakdown / Corrective / Preventive,TARGET basis (Breakdown + Corrective)
+maintenance_notifications,notif_date,datetime64,Notification logging date,May lag malfunct_start past split cutoff
+maintenance_notifications,malfunct_start,datetime64,Malfunction or maintenance start date,Official train/val/test split column
+maintenance_notifications,malfunct_end,datetime64,Malfunction end date,Empty for preventive rows
+maintenance_notifications,notification_text,string,Free-text notification description,Source for keyword features
+maintenance_notifications,functional_location_text,string,Office / section / substation location,Source for section features
+maintenance_notifications,equipment_text,string,Equipment label (e.g. 250 KVA TRANSFORMER),Source for kVA rating regex
+maintenance_notifications,parts_serviced,string,"Part serviced (breather, oil, etc.)",Sparse; empty for preventive rows
+prediction_candidates,dt_maint_id,string,329 candidate DT IDs seen before 2026-06-01,Exact union of train+val non-null IDs
+prediction_candidates,window_start,datetime64,Hidden test window start (2026-06-01),Withheld target window
+prediction_candidates,window_end,datetime64,Hidden test window end (2026-09-30),Withheld target window

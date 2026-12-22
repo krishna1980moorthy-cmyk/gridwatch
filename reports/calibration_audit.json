@@ -1,0 +1,51 @@
+{
+  "base_rate": 0.0676,
+  "n_samples": 207,
+  "n_positives": 14,
+  "constant_baseline": {
+    "brier_score": 0.0631,
+    "log_loss": 0.2475
+  },
+  "models": {
+    "LR_balanced_raw": {
+      "cv_ap_mean": 0.6236,
+      "cv_ap_std": 0.3376,
+      "oof_ap": 0.4114,
+      "oof_roc_auc": 0.819,
+      "brier_score": 0.1147,
+      "log_loss": 0.3869,
+      "mean_pred": 0.2603,
+      "median_pred": 0.1564
+    },
+    "LR_unweighted_raw": {
+      "cv_ap_mean": 0.6173,
+      "cv_ap_std": 0.3389,
+      "oof_ap": 0.396,
+      "oof_roc_auc": 0.8038,
+      "brier_score": 0.0522,
+      "log_loss": 0.1974,
+      "mean_pred": 0.0712,
+      "median_pred": 0.0388
+    },
+    "LR_balanced_sigmoid_nested": {
+      "cv_ap_mean": 0.5817,
+      "cv_ap_std": 0.3562,
+      "oof_ap": 0.3352,
+      "oof_roc_auc": 0.7816,
+      "brier_score": 0.0554,
+      "log_loss": 0.2077,
+      "mean_pred": 0.0773,
+      "median_pred": 0.0406
+    },
+    "LR_unweighted_sigmoid_nested": {
+      "cv_ap_mean": 0.571,
+      "cv_ap_std": 0.3054,
+      "oof_ap": 0.2977,
+      "oof_roc_auc": 0.7554,
+      "brier_score": 0.0554,
+      "log_loss": 0.2096,
+      "mean_pred": 0.0776,
+      "median_pred": 0.0455
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.local
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local runtime state & backups
+backend/gridwatch.db
+backend/uploads/
+_backups/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

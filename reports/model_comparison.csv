@@ -1,0 +1,6 @@
+model,cv_ap_mean,cv_ap_std,average_precision,pr_auc,roc_auc,precision_at_20,recall_at_50,best_f1,best_threshold,best_params
+LogisticRegression,0.6236,0.3376,0.4114,0.3743,0.819,0.35,0.6429,0.5455,0.8731,"{""clf__C"": 0.05, ""clf__class_weight"": ""balanced""}"
+HistGradientBoosting,0.6032,0.3543,0.2912,0.2622,0.7234,0.45,0.6429,0.5333,0.2335,"{""clf__l2_regularization"": 0.1, ""clf__learning_rate"": 0.03, ""clf__max_depth"": 2, ""clf__min_samples_leaf"": 15}"
+ExtraTrees,0.5679,0.3216,0.3594,0.3218,0.7454,0.35,0.6429,0.4615,0.6428,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": 3, ""clf__min_samples_leaf"": 4, ""clf__n_estimators"": 200}"
+RandomForest,0.5519,0.2678,0.3792,0.3415,0.7672,0.35,0.7143,0.5,0.6465,"{""clf__class_weight"": ""balanced_subsample"", ""clf__max_depth"": 3, ""clf__min_samples_leaf"": 4, ""clf__n_estimators"": 200}"
+DummyClassifier,0.0676,0.0094,0.0634,0.1273,0.4682,0.05,0.2143,0.1267,0.0663,"{""strategy"": ""prior""}"

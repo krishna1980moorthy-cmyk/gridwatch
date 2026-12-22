@@ -1,0 +1,6 @@
+table_name,row_count,col_count,total_cells,total_null_cells,null_cell_pct,exact_duplicate_rows,memory_mb,date_min,date_max
+dt_master,1151,5,5755,0,0.0,0,0.0949,,
+dt_peak_loading_2026_05,12385,9,111465,0,0.0,0,1.4357,2026-05-01 00:00:00,2026-05-31 00:00:00
+train_maintenance_notifications,283,9,2547,450,17.67,0,0.0476,2025-06-10 00:00:00,2026-07-14 00:00:00
+val_maintenance_notifications,186,9,1674,490,29.27,0,0.0311,2026-04-01 00:00:00,2026-08-12 00:00:00
+test_prediction_candidates,329,3,987,0,0.0,0,0.0114,2026-06-01 00:00:00,2026-09-30 00:00:00
